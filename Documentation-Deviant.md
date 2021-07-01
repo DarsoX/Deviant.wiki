@@ -6,9 +6,9 @@ _Модуль, позволяющий обращаться к Deviant Api кот
 * Модуль: [Pypi](https://pypi.org/project/deviant/)
 * Поддержать автора: Z565980380935
 
+1. [Установка модуля](#anchor_name)
 
-
-# Установка модуля:
+# <a name="anchor_name"></a> Установка модуля:
 
 * Bash: `pip install deviant`
 
