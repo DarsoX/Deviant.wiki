@@ -5,10 +5,20 @@ _Модуль, позволяющий обращаться к Deviant Api кот
 * Разработчик: [DarsoX](https://vk.com/darsox)
 * Модуль: [Pypi](https://pypi.org/project/deviant/)
 * Поддержать автора: Z565980380935
+***
 
-1. [Установка модуля](#anchor_name)
+> 1. [Установка модуля](#setup)
+>> 2. [Doken](#setup)
+>> 3. [Token](#setup)
+> 4. [StickersGet - Получение наборов стикеров юзера](#StickersGet)
+> 5. [StickersInfoGet - Получение информации о стикере](#StickersInfoGet)
+> 6. [AppsGet - Получение информации о приложениях пользователя вк](#AppsGet)
+> 7. [GroupsGet - Получение информации о группах пользователя вк](#GroupsGet)
+> 8. [BalaYandex - Балабоба от яндекса](#BalaYandex)
+> 9. [TranslatorEmj - Переводчик текста в эмоджи](#TranslatorEmj)
+***
 
-# <a name="anchor_name"></a> Установка модуля:
+# <a name="setup"></a> Установка модуля:
 
 * Bash: `pip install deviant`
 
@@ -19,7 +29,7 @@ _Модуль, позволяющий обращаться к Deviant Api кот
 
 
 ***
-## Пример использования Doken:
+## <a name="Doken"></a> Пример использования Doken:
 ~~~python
 from deviant import Deviant
 
@@ -28,7 +38,7 @@ dev.apps_get(1)
 ~~~
 Doken можно получить тут: https://vk.com/app7440630
 
-## Пример использования Token:
+## <a name="Token"></a> Пример использования Token:
 ~~~python
 from deviant import Deviant
 
@@ -37,8 +47,9 @@ dev.apps_get(1)
 ~~~
 Token можно получить тут: https://vkhost.github.io/
 
+***
 
-## StickersGet (Получение наборов стикеров юзера):
+## <a name="StickersGet"></a> StickersGet (Получение наборов стикеров юзера):
 * Метод: stickers_get(user_id)
 * Описание: Получение стикеров пользователя в вк.
 * Параметры: _user_id_ - ID пользователя вконтакте.
@@ -68,7 +79,7 @@ print(deviant_info)
 
 ***
 
-## StickersInfoGet (Получение информации о стикере):
+## <a name="StickersInfoGet"></a> StickersInfoGet (Получение информации о стикере):
 * Метод: stickers_info_get(sticker_id)
 * Описание: Получает информацию о стикере.
 * Параметры: _sticker_id_ - ID стикера вконтакте.
@@ -103,7 +114,7 @@ print(deviant_info)
 
 ***
 
-## AppsGet (Получение информации о приложениях пользователя вк):
+## <a name="AppsGet"></a> AppsGet (Получение информации о приложениях пользователя вк):
 * Метод: apps_get(user_id)
 * Описание: Получает информацию о приложениях которые создал пользователь в вк.
 * Параметры: _user_id_ - ID пользователя вконтакте.
@@ -131,7 +142,7 @@ print(deviant_info)
 
 ***
 
-## GroupsGet (Получение информации о группах пользователя вк):
+## <a name="GroupsGet"></a> GroupsGet (Получение информации о группах пользователя вк):
 * Метод: groups_get(user_id)
 * Описание: Получает информацию о группах которые создал пользователь в вк.
 * Параметры: _user_id_ - ID пользователя вконтакте.
@@ -158,7 +169,7 @@ print(deviant_info)
 
 ***
 
-## BalaYandex (Балабоба от яндекса):
+## <a name="BalaYandex"></a> BalaYandex (Балабоба от яндекса):
 * Метод: balayandex_get(text,style)
 * Описание: Функционал Балабоба от яндекса - генерирует текст за заданным предложением.
 * Параметр 1: _text_ - Ваше предложение, слово на которое должен запустится генератор.
@@ -197,7 +208,7 @@ print(deviant_info)
 
 ***
 
-## TranslatorEmj (Переводчик текста в эмоджи):
+## <a name="TranslatorEmj"></a> TranslatorEmj (Переводчик текста в эмоджи):
 * Метод: translator_emj(text,lang)
 * Описание: Переводит текст с английского или русского в эмоджи.
 * Параметр 1: text - Слово или предложение, которое необходимо перевести.
