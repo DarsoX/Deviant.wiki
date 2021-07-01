@@ -10,12 +10,12 @@ _Модуль, позволяющий обращаться к Deviant Api кот
 > 1. [Установка модуля](#setup)
 >> 2. [Doken](#setup)
 >> 3. [Token](#setup)
-> 4. [StickersGet - Получение наборов стикеров юзера](#StickersGet)
-> 5. [StickersInfoGet - Получение информации о стикере](#StickersInfoGet)
-> 6. [AppsGet - Получение информации о приложениях пользователя вк](#AppsGet)
-> 7. [GroupsGet - Получение информации о группах пользователя вк](#GroupsGet)
-> 8. [BalaYandex - Балабоба от яндекса](#BalaYandex)
-> 9. [TranslatorEmj - Переводчик текста в эмоджи](#TranslatorEmj)
+> 4. [StickersGet](#StickersGet) - Получение наборов стикеров юзера
+> 5. [StickersInfoGet](#StickersInfoGet) - Получение информации о стикере
+> 6. [AppsGet](#AppsGet) - Получение информации о приложениях пользователя вк
+> 7. [GroupsGet](#GroupsGet) - Получение информации о группах пользователя вк
+> 8. [BalaYandex](#BalaYandex) - Балабоба от яндекса
+> 9. [TranslatorEmj](#TranslatorEmj) - Переводчик текста в эмоджи
 ***
 
 # <a name="setup"></a> Установка модуля:
