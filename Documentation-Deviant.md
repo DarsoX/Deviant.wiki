@@ -1,6 +1,14 @@
 # Deviant
 _Модуль, позволяющий обращаться к Deviant Api который позволяет добавлять в вашего бота ВК новый функционал_
 
+* Язык: Python
+* Разработчик: [DarsoX](https://vk.com/darsox)
+* Модуль: [Pypi](https://pypi.org/project/deviant/)
+* Поддержать автора: Z565980380935
+
+***
+> 
+
 # Установка модуля:
 
 * Bash: `pip install deviant`
