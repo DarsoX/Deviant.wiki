@@ -18,7 +18,7 @@ _Модуль, позволяющий обращаться к Deviant Api кот
 > 9. [BalaYandex](#BalaYandex) - Балабоба от яндекса
 > 10. [TranslatorEmj](#TranslatorEmj) - Переводчик текста в эмоджи
 > 11. [KeyGenerator](#KeyGenerator)- Генератор ключей
-> 12. [GetChatsLink] (#GetChatsLink) - Получает ссылку на чат и информацию по нем. 〔 vk.com/slikkness 〕
+> 12. [GetChatsLink] (#GetChatsLink) - Получает ссылку на чат и информацию по нем. 〔 https/vk.com/slikkness 〕
 ***
 
 # <a name="setup"></a> Установка модуля:
