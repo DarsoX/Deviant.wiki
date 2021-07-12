@@ -332,7 +332,7 @@ print(deviant_info)
 
 ## <a name="GetChatsLink"></a> GetChatsLink (Получает ссылку на чат и информацию по нем.):
 * Метод: get_chat_link()
-* Автор: Автор: https://vk.com/slikkness
+* Автор: https://vk.com/slikkness
 * Описание: Получает информацию о случайной беседе и ссылку на вход в нее.
 * Пример: 
 ~~~python
