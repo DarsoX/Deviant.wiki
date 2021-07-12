@@ -18,6 +18,7 @@ _Модуль, позволяющий обращаться к Deviant Api кот
 > 9. [BalaYandex](#BalaYandex) - Балабоба от яндекса
 > 10. [TranslatorEmj](#TranslatorEmj) - Переводчик текста в эмоджи
 > 11. [KeyGenerator](#KeyGenerator)- Генератор ключей
+> 12. [GetChatsLink] (#GetChatsLink) - Получает ссылку на чат и информацию по нем. 〔 Автор: https://vk.com/slikkness 〕
 ***
 
 # <a name="setup"></a> Установка модуля:
@@ -26,7 +27,7 @@ _Модуль, позволяющий обращаться к Deviant Api кот
 
 * Pythonanywhere: `pip3 install --user deviant`
 
-* Requirements.txt: `deviant == 0.0.3`
+* Requirements.txt: `deviant == 0.0.5`
 
 
 
@@ -324,4 +325,35 @@ print(deviant_info)
 ~~~python
 --|deviant - Массив с результатом.
 ----|code- генерируемый текст
+~~~
+
+
+***
+
+## <a name="GetChatsLink"></a> GetChatsLink (Получает ссылку на чат и информацию по нем.):
+* Метод: get_chat_link()
+* Автор: Автор: https://vk.com/slikkness
+* Описание: Генерирует случайный ключ.
+* Пример: 
+~~~python
+from deviant import Deviant
+
+dev = Deviant(doken = 'Ваш DOKEN')
+
+deviant_info = dev.generator()
+print(deviant_info)
+~~~
+
+* Результат:
+~~~python
+--|deviant - Массив с результатом.
+----|name - Название чата.
+----|user - Количество участников чата.
+----|creator - ID создателя чата.
+----|online_admin - Онлайн админ или нет.
+----|online_user - Количество частников в онлайне.
+----|bots - Массив с ботами в чате.
+------|name - Название бота.
+------|id - ID бота.
+----|link - Ссылка на чат.
 ~~~
