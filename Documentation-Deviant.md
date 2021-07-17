@@ -52,7 +52,7 @@ Token можно получить тут: https://vkhost.github.io/
 
 ***
 
-## <a name="StickersGet"></a> StickersGet (Получение наборов стикеров юзера):
+## <a name="StickersGet"></a> StickersGet (Получение наборов стикеров юзера): ![alt tag](https://github.com/DarsoX/Deviant/blob/main/DOKEN.png "Требуется Token/Doken")
 * Метод: stickers_get(user_id)
 * Описание: Получение стикеров пользователя в вк.
 * Параметры: _user_id_ - ID пользователя вконтакте.
@@ -83,7 +83,7 @@ print(deviant_info)
 
 ***
 
-## <a name="StickersFullGet"></a> StickersFullGet (Получение наборов стикеров юзера 〔 Детально 〕):
+## <a name="StickersFullGet"></a> StickersFullGet (Получение наборов стикеров юзера 〔 Детально 〕): ![alt tag](https://github.com/DarsoX/Deviant/blob/main/DOKEN.png "Требуется Token/Doken")
 * Метод: stickers_full_get(user_id,type)
 * Описание: Получение стикеров пользователя в вк детальней, чем метод "StickersGet".
 * Параметр 1: _user_id_ - ID пользователя вконтакте.
@@ -156,7 +156,7 @@ print(deviant_info)
 
 ***
 
-## <a name="StickersInfoGet"></a> StickersInfoGet (Получение информации о стикере):
+## <a name="StickersInfoGet"></a> StickersInfoGet (Получение информации о стикере): ![alt tag](https://github.com/DarsoX/Deviant/blob/main/DOKEN.png "Требуется Token/Doken")
 * Метод: stickers_info_get(sticker_id)
 * Описание: Получает информацию о стикере.
 * Параметры: _sticker_id_ - ID стикера вконтакте.
