@@ -10,7 +10,7 @@ _Модуль, позволяющий обращаться к Deviant Api кот
 > 1. [Установка модуля](#setup)
 >> 2. [Doken](#setup)
 >> 3. [Token](#setup)
-> 4. [StickersGet](#StickersGet) - Получение наборов стикеров юзера
+> 4. [StickersGet](#StickersGet) - Получение наборов стикеров юзера ![alt tag](DOKEN.png "Требуется Token/Doken")
 > 5. [StickersInfoGet](#StickersInfoGet) - Получение информации о стикере
 > 6. [StickersFullGet](#StickersFullGet ) - Получение наборов стикеров юзера 〔 Детально 〕
 > 7. [AppsGet](#AppsGet) - Получение информации о приложениях пользователя вк
