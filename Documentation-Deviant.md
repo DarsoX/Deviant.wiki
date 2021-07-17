@@ -6,7 +6,7 @@ _Модуль, позволяющий обращаться к Deviant Api кот
 * Модуль: [Pypi](https://pypi.org/project/deviant/)
 * Поддержать автора: Z565980380935
 ***
-![alt tag](https://github.com/DarsoX/Deviant/blob/main/DOKEN.png "Требуется Token/Doken")  Метка: Требуется Doken или Token
+![alt tag](https://github.com/DarsoX/Deviant/blob/main/DOKEN.png "Требуется Token/Doken")  - Требуется Doken или Token
 
 > 1. [Установка модуля](#setup)
 >> 2. [Doken](#setup)
