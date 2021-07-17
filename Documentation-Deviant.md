@@ -11,8 +11,8 @@ _Модуль, позволяющий обращаться к Deviant Api кот
 >> 2. [Doken](#setup)
 >> 3. [Token](#setup)
 > 4. [StickersGet](#StickersGet) - Получение наборов стикеров юзера ![alt tag](https://github.com/DarsoX/Deviant/blob/main/DOKEN.png "Требуется Token/Doken")
-> 5. [StickersInfoGet](#StickersInfoGet) - Получение информации о стикере
-> 6. [StickersFullGet](#StickersFullGet ) - Получение наборов стикеров юзера 〔 Детально 〕
+> 5. [StickersInfoGet](#StickersInfoGet) - Получение информации о стикере ![alt tag](https://github.com/DarsoX/Deviant/blob/main/DOKEN.png "Требуется Token/Doken")
+> 6. [StickersFullGet](#StickersFullGet ) - Получение наборов стикеров юзера 〔 Детально 〕 ![alt tag](https://github.com/DarsoX/Deviant/blob/main/DOKEN.png "Требуется Token/Doken")
 > 7. [AppsGet](#AppsGet) - Получение информации о приложениях пользователя вк
 > 8. [GroupsGet](#GroupsGet) - Получение информации о группах пользователя вк
 > 9. [BalaYandex](#BalaYandex) - Балабоба от яндекса
