@@ -340,7 +340,7 @@ from deviant import Deviant
 
 dev = Deviant(doken = 'Ваш DOKEN')
 
-deviant_info = dev.generator()
+deviant_info = dev.get_chat_link()
 print(deviant_info)
 ~~~
 
