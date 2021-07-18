@@ -22,7 +22,7 @@ _Модуль, позволяющий обращаться к Deviant Api кот
 > 12. [KeyGenerator](#KeyGenerator)- Генератор ключей
 > 13. [GetChatsLink](#GetChatsLink) - Получает ссылку на чат и информацию по нем. 〔 https://vk.com/slikkness 〕
 > 14. [GetTesterInfo](#GetTesterInfo) - Получение карточки тестировщика пользователя.
-> 15. [Ping](#Ping ) - Получение карточки тестировщика пользователя.
+> 15. [Ping](#Ping ) - Получение скорости отклика сервера Вк и Deviant Api
 
 
 ***
