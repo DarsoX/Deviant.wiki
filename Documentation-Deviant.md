@@ -33,7 +33,7 @@ _Модуль, позволяющий обращаться к Deviant Api кот
 
 * Pythonanywhere: `pip3 install --user deviant`
 
-* Requirements.txt: `deviant == 0.0.5`
+* Requirements.txt: `deviant == 0.0.9`
 
 
 
