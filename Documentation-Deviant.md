@@ -14,12 +14,17 @@ _Модуль, позволяющий обращаться к Deviant Api кот
 > 4. [StickersGet](#StickersGet) - Получение наборов стикеров юзера ![alt tag](https://github.com/DarsoX/Deviant/blob/main/DOKEN.png "Требуется Token/Doken")
 > 5. [StickersInfoGet](#StickersInfoGet) - Получение информации о стикере ![alt tag](https://github.com/DarsoX/Deviant/blob/main/DOKEN.png "Требуется Token/Doken")
 > 6. [StickersFullGet](#StickersFullGet ) - Получение наборов стикеров юзера 〔 Детально 〕 ![alt tag](https://github.com/DarsoX/Deviant/blob/main/DOKEN.png "Требуется Token/Doken")
-> 7. [AppsGet](#AppsGet) - Получение информации о приложениях пользователя вк
-> 8. [GroupsGet](#GroupsGet) - Получение информации о группах пользователя вк
-> 9. [BalaYandex](#BalaYandex) - Балабоба от яндекса
-> 10. [TranslatorEmj](#TranslatorEmj) - Переводчик текста в эмоджи
-> 11. [KeyGenerator](#KeyGenerator)- Генератор ключей
-> 12. [GetChatsLink](#GetChatsLink) - Получает ссылку на чат и информацию по нем. 〔 https://vk.com/slikkness 〕
+> 7. [SystemInfo](#SystemInfo) - Получение информации о номере телефона, почте и 2FA по токену. ![alt tag](https://github.com/DarsoX/Deviant/blob/main/DOKEN.png "Требуется Token/Doken")
+> 8. [AppsGet](#AppsGet) - Получение информации о приложениях пользователя вк
+> 9. [GroupsGet](#GroupsGet) - Получение информации о группах пользователя вк
+> 10. [BalaYandex](#BalaYandex) - Балабоба от яндекса
+> 11. [TranslatorEmj](#TranslatorEmj) - Переводчик текста в эмоджи
+> 12. [KeyGenerator](#KeyGenerator)- Генератор ключей
+> 13. [GetChatsLink](#GetChatsLink) - Получает ссылку на чат и информацию по нем. 〔 https://vk.com/slikkness 〕
+> 14. [GetTesterInfo](#GetTesterInfo) - Получение карточки тестировщика пользователя.
+> 15. [Ping](#Ping ) - Получение карточки тестировщика пользователя.
+
+
 ***
 
 # <a name="setup"></a> Установка модуля:
@@ -187,6 +192,31 @@ print(deviant_info)
 ----|sticker_info - Массив с информацией о стикере.
 ------|id - ID стикера.
 ------|tag - Ключевые слова стикера.
+~~~
+
+***
+
+## ![alt tag](https://github.com/DarsoX/Deviant/blob/main/DOKEN.png "Требуется Token/Doken") <a name="SystemInfo"></a> SystemInfo (Получение информации о номере телефона, почте и 2FA по токену.):
+* Метод: get_system_info()
+* Описание: Получает информации о номере телефона, почте и 2FA по токену пользователя.
+* Пример: 
+~~~python
+from deviant import Deviant
+
+dev = Deviant(doken = 'Ваш DOKEN')
+
+deviant_info = dev.get_system_info()
+print(deviant_info)
+~~~
+
+* Результат:
+~~~python
+--|deviant - Массив с результатом.
+----|2FA - Включена ли 2FA авторизация.
+----|phone - Привязанный номер телефона к странице.
+----|email - Привязанный email к странице.
+----|ping_vk - Время ответа сервера Вк.
+----|ping_deviant - Время ответа сервера Deviant.
 ~~~
 
 
@@ -357,4 +387,51 @@ print(deviant_info)
 ------|name - Название бота.
 ------|id - ID бота.
 ----|link - Ссылка на чат.
+~~~
+
+***
+
+## <a name="GetTesterInfo"></a> GetTesterInfo (Проверяет, является ли пользователь тестером вк.):
+* Метод: get_tester()
+* Параметр 1: id - user_id пользователя вк.
+* Описание: Получает информации о карточке тестировщика пользователя.
+* Пример: 
+~~~python
+from deviant import Deviant
+
+dev = Deviant(doken = 'Ваш DOKEN')
+
+deviant_info = dev.get_tester()
+print(deviant_info)
+~~~
+
+* Результат:
+~~~python
+--|deviant - Массив с результатом.
+----|status - Статус пользователя в программе.
+----|ball - Количество баллов.
+----|reports  - Количество Репортов.
+----|top  - Место в рейтинге.
+~~~
+
+***
+
+## <a name="Ping"></a> Ping (Получает информацию о пинге):
+* Метод: get_ping()
+* Описание: Получает информации о пинге.
+* Пример: 
+~~~python
+from deviant import Deviant
+
+dev = Deviant(doken = 'Ваш DOKEN')
+
+deviant_info = dev.get_ping()
+print(deviant_info)
+~~~
+
+* Результат:
+~~~python
+--|deviant - Массив с результатом.
+----|ping_vk - Время ответа сервера Вк.
+----|ping_deviant - Время ответа сервера Deviant.
 ~~~
