@@ -22,7 +22,8 @@ _Модуль, позволяющий обращаться к Deviant Api кот
 > 12. [KeyGenerator](#KeyGenerator)- Генератор ключей
 > 13. [GetChatsLink](#GetChatsLink) - Получает ссылку на чат и информацию по нем. 〔 https://vk.com/slikkness 〕
 > 14. [GetTesterInfo](#GetTesterInfo) - Получение карточки тестировщика пользователя.
-> 15. [Ping](#Ping ) - Получение скорости отклика сервера Вк и Deviant Api
+> 15. [Ping](#Ping ) - Получение скорости отклика сервера Вк и Deviant Api.
+> 16. [GetWhatAnime](#GetWhatAnime) - Поиск аниме по скриншоту.
 
 
 ***
@@ -482,4 +483,36 @@ print(deviant_info)
 --|deviant - Массив с результатом.
 ----|ping_vk - Время ответа сервера Вк.
 ----|ping_deviant - Время ответа сервера Deviant.
+~~~
+
+
+***
+
+## <a name="GetWhatAnime"></a> GetWhatAnime (Ищет аниме по скриншоту):
+* Метод: get_what_anime(img)
+* Описание: Ищет аниме по скриншоту из аниме.
+* Параметр: img - ссылка изображения с окончанием на ".png" и ".jpg".
+* Пример: 
+~~~python
+#На данный момент, данного метода нет в модуле. (Поэтому используем Requests)
+import requests
+
+img = "https://pm1.narvii.com/6505/fa89d828ec6e623031aea6a4f0ca34720bcd8fa2_hq.jpg" #Тут вставьте свою ссылку на скриншот.
+info = requests.post("https://deviantapi.pythonanywhere.com/api/GetWhatAnime?img={}".format(img)).json()
+
+print(info)
+~~~
+
+* Результат:
+~~~python
+--|deviant - Массив с результатом.
+----|title - Массив с названиями аниме.
+------|orig_name - Оригинальное название.
+------|romaji_name - Романдзи название.
+------|english_name - Название на английськом.
+----|synonyms - Список синонимных названий.
+----|accuracy - Точность поиска.
+----|hentai - Присутсвует ли хентай.
+----|episode - Эпизод в аниме.
+----|rating - Рейтинг.
 ~~~
