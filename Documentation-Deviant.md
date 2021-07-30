@@ -522,3 +522,30 @@ print(info)
 ----|episode - Эпизод в аниме.
 ----|rating - Рейтинг.
 ~~~
+
+
+***
+
+## <a name="GetGroupsSubscription"></a> GetGroupsSubscription (Проверяет общие подписки на открытие группы пользователей) :
+* Метод: get_groups_sub(id,user_id)
+* Описание: Проверяет общие подписки пользователе1
+* Параметр 1: id - id пользователя кого ищем в подписках групп user_id. 
+* Параметр 2: user_id - id пользователя чьи группы проверяем. 
+* Пример: 
+~~~python
+#На данный момент, данного метода нет в модуле. (Поэтому используем Requests)
+import requests
+
+doken = "ВАШ_ТОКЕН_ИЛИ_DOKEN" 
+
+id = 1
+user_id = 2
+requests.post("https://deviantapi.pythonanywhere.com/api/GetGroupsSubscription?id={}&user_id={}&doken={}".format(id, user_id,doken)).json()
+
+print(info)
+~~~
+
+* Результат:
+~~~python
+--|deviant - Массив с результатом.
+~~~
